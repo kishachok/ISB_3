@@ -1,0 +1,41 @@
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+╷
+├─ JUnit Jupiter ✔
+│  └─ BonusCalculatorTest ✔
+│     ├─ missingRecord() ✔
+│     ├─ boundaryAtEightyPercent(double, double) ✔
+│     │  ├─ [1] 79.99, 5000 ✔
+│     │  ├─ [2] 80, 15000 ✔
+│     │  └─ [3] 80.01, 15000 ✔
+│     ├─ zeroSalary() ✔
+│     ├─ invalidNumber() ✔
+│     ├─ fiveYears() ✔
+│     ├─ overLimit() ✔
+│     ├─ atLimit() ✔
+│     ├─ negativeYears() ✔
+│     ├─ combined() ✔
+│     ├─ topRating() ✔
+│     ├─ negativeKpi() ✔
+│     ├─ ratingLow() ✔
+│     ├─ negativeSalaryMustBeRejected() ✔
+│     ├─ sixYears() ✔
+│     └─ ratingHigh() ✔
+├─ JUnit Vintage ✔
+└─ JUnit Platform Suite ✔
+
+Test run finished after 138 ms
+[         5 containers found      ]
+[         0 containers skipped    ]
+[         5 containers started    ]
+[         0 containers aborted    ]
+[         5 containers successful ]
+[         0 containers failed     ]
+[        17 tests found           ]
+[         0 tests skipped         ]
+[        17 tests started         ]
+[         0 tests aborted         ]
+[        17 tests successful      ]
+[         0 tests failed          ]
+

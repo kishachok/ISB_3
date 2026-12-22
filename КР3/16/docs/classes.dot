@@ -1,0 +1,19 @@
+digraph Scheme {
+graph [bgcolor="white", rankdir=TB, nodesep=0.16, ranksep=0.23, pad=0.1];
+node [shape=box, style="rounded,filled", fontname="Arial", fontsize=15, color="#35618b", fontcolor="#123653", fillcolor="#eef6fc", margin="0.11,0.07"];
+edge [fontname="Arial", fontsize=13, color="#3f617a", arrowsize=0.7];
+
+node [shape=record style=filled];
+n0 [label="{Main|main()}"];
+n1 [label="{BatchProcessor|− processor|+ processAll(List, int)}"];
+n2 [label="{DocumentProcessor|+ process()}"];
+n3 [label="{Document|id, sizeKb, type}"];
+n4 [label="{ProcessingResult|documentId, checksum}"];
+n5 [label="{BatchResult|success, large, errors\nLARGE_KB = 35|+ registerSuccess()\n+ registerError()\n+ successCount()\n+ largeCount(), errors()}"];
+n0 -> n1 [style=dashed arrowhead=vee label=""];
+n1 -> n2 [arrowhead=none label="1"];
+n2 -> n3 [style=dashed arrowhead=vee label=""];
+n2 -> n4 [style=dashed arrowhead=vee label=""];
+n1 -> n5 [style=dashed arrowhead=vee label=""];
+n4 -> n5 [style=invis label=""];
+}

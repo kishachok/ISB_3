@@ -1,0 +1,31 @@
+digraph Scheme {
+graph [bgcolor="white", rankdir=TB, nodesep=0.16, ranksep=0.23, pad=0.1];
+node [shape=box, style="rounded,filled", fontname="Arial", fontsize=15, color="#35618b", fontcolor="#123653", fillcolor="#eef6fc", margin="0.11,0.07"];
+edge [fontname="Arial", fontsize=13, color="#3f617a", arrowsize=0.7];
+
+node [shape=record style=filled];
+n0 [label="{NotificationService|BACKUP = INTERNAL|+ notify()}"];
+n1 [label="{ChannelFactory|+ get()}"];
+n2 [label="{ChannelType|«enum»}"];
+n3 [label="{NotificationChannel|«interface»|+ supports(), send()}"];
+n4 [label="{NotificationRequest|type, recipient\nmessage}"];
+n5 [label="{NotificationResult|success, details}"];
+n6 [label="{EmailChannel|+ supports(), send()}"];
+n7 [label="{SmsChannel|LIMIT = 35|+ supports(), send()}"];
+n8 [label="{InternalChannel|+ supports(), send()}"];
+n9 [label="{PushChannel|+ supports(), send()}"];
+n0 -> n1 [arrowhead=none label="1"];
+n1 -> n2 [style=dashed arrowhead=vee label=""];
+n1 -> n3 [style=dashed arrowhead=vee label=""];
+n0 -> n3 [style=dashed arrowhead=vee label=""];
+n3 -> n4 [style=dashed arrowhead=vee label=""];
+n3 -> n5 [style=dashed arrowhead=vee label=""];
+n3 -> n6 [dir=back arrowtail=empty style=dashed label=""];
+n3 -> n7 [dir=back arrowtail=empty style=dashed label=""];
+n3 -> n8 [dir=back arrowtail=empty style=dashed label=""];
+n3 -> n9 [dir=back arrowtail=empty style=dashed label=""];
+n4 -> n6 [style=invis label=""];
+n5 -> n7 [style=invis label=""];
+n6 -> n8 [style=invis label=""];
+n7 -> n9 [style=invis label=""];
+}

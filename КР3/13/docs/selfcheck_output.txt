@@ -1,0 +1,12 @@
+PASS midnight and minimum
+PASS touch
+PASS overlap
+PASS 34 min
+PASS 35 min
+PASS earlier
+PASS other room 8h
+PASS 14 min
+PASS 481 min
+PASS past
+PASS null
+PASS no side effects

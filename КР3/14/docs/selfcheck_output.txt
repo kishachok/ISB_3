@@ -1,0 +1,5 @@
+PASS 79.99
+PASS 80
+PASS cap
+PASS negative
+PASS missing

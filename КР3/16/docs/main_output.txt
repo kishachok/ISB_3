@@ -1,0 +1,2 @@
+1 threads: 189,88 ms ok=7 large=5 errors={7:D7=java.lang.IllegalArgumentException: Invalid document}
+4 threads: 54,34 ms ok=7 large=5 errors={7:D7=java.lang.IllegalArgumentException: Invalid document}

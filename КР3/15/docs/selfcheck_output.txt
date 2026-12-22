@@ -1,0 +1,8 @@
+PASS 35
+PASS 36
+PASS bad phone
+PASS bad mail
+PASS email
+PASS push
+PASS missing
+PASS blank

@@ -1,0 +1,33 @@
+digraph Scheme {
+graph [bgcolor="white", rankdir=TB, nodesep=0.16, ranksep=0.23, pad=0.1];
+node [shape=box, style="rounded,filled", fontname="Arial", fontsize=15, color="#35618b", fontcolor="#123653", fillcolor="#eef6fc", margin="0.11,0.07"];
+edge [fontname="Arial", fontsize=13, color="#3f617a", arrowsize=0.7];
+
+n0 [label="Начало" shape=oval fillcolor="#d9efe8"];
+ne [label="Конец" shape=oval fillcolor="#d9efe8"];
+n1 [label="Проверить тестами KPI 79,99,\n80 и 80,01, стаж 5 и 6 лет" ];
+n2 [label="Воспроизвести ошибки JUnit" ];
+n3 [label="Исправить проверку оклада,\nKPI, рейтинга и стажа" ];
+n4 [label="KPI ≥ 80?" shape=diamond height=0.25 margin=0.02 fillcolor="#fff0cf" color="#946f28"];
+n5 [label="Ставка 15 %" ];
+n6 [label="Ставка 5 %" ];
+n7 [label="При рейтинге 5 добавить 5 п.п.,\nпри стаже > 5 лет ещё 2 п.п." ];
+n8 [label="Взять минимум из 35 000\nи произведения оклада\nна ставку" ];
+n9 [label="Повторить весь набор тестов" ];
+n10 [label="Все прошли?" shape=diamond height=0.25 margin=0.02 fillcolor="#fff0cf" color="#946f28"];
+n11 [label="Уточнить причину" fillcolor="#ffebe4" color="#a7492f"];
+n0 -> n1 [label=""];
+n1 -> n2 [label=""];
+n2 -> n3 [label=""];
+n3 -> n4 [label=""];
+n4 -> n5 [label="да"];
+n5 -> n7 [label=""];
+n7 -> n8 [label=""];
+n8 -> n9 [label=""];
+n9 -> n10 [label=""];
+n4 -> n6 [label="нет"];
+n6 -> n7 [label=""];
+n10 -> ne [label="да"];
+n10 -> n11 [label="нет"];
+n11 -> n3 [label=""];
+}

@@ -1,0 +1,150 @@
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+╷
+├─ JUnit Jupiter ✔
+│  └─ BonusCalculatorTest ✔
+│     ├─ missingRecord() ✘ Unexpected exception type thrown, expected: <java.lang.IllegalArgumentException> but was: <java.lang.NullPointerException>
+│     ├─ boundaryAtEightyPercent(double, double) ✔
+│     │  ├─ [1] 79.99, 5000 ✔
+│     │  ├─ [2] 80, 15000 ✘ expected: <15000.0> but was: <5000.0>
+│     │  └─ [3] 80.01, 15000 ✔
+│     ├─ zeroSalary() ✔
+│     ├─ invalidNumber() ✘ Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+│     ├─ fiveYears() ✔
+│     ├─ overLimit() ✘ expected: <35000.0> but was: <40000.0>
+│     ├─ atLimit() ✔
+│     ├─ negativeYears() ✘ Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+│     ├─ combined() ✔
+│     ├─ topRating() ✔
+│     ├─ negativeKpi() ✘ Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+│     ├─ ratingLow() ✘ Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+│     ├─ negativeSalaryMustBeRejected() ✘ Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+│     ├─ sixYears() ✔
+│     └─ ratingHigh() ✘ Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+├─ JUnit Vintage ✔
+└─ JUnit Platform Suite ✔
+
+Failures (9):
+  JUnit Jupiter:BonusCalculatorTest:missingRecord()
+    MethodSource [className = 'ru.edu.pr11.BonusCalculatorTest', methodName = 'missingRecord', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: Unexpected exception type thrown, expected: <java.lang.IllegalArgumentException> but was: <java.lang.NullPointerException>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:67)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+       org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3115)
+       ru.edu.pr11.BonusCalculatorTest.missingRecord(BonusCalculatorTest.java:37)
+       [...]
+     Caused by: java.lang.NullPointerException: Cannot invoke "ru.edu.pr11.EmployeePerformance.salary()" because "<parameter1>" is null
+       ru.edu.pr11.BonusCalculator.calculate(BonusCalculator.java:3)
+       ru.edu.pr11.BonusCalculatorTest.lambda$missingRecord$6(BonusCalculatorTest.java:37)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
+       [...]
+  JUnit Jupiter:BonusCalculatorTest:boundaryAtEightyPercent(double, double):[2] 80, 15000
+    MethodSource [className = 'ru.edu.pr11.BonusCalculatorTest', methodName = 'boundaryAtEightyPercent', methodParameterTypes = 'double, double']
+    => org.opentest4j.AssertionFailedError: expected: <15000.0> but was: <5000.0>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:86)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:81)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1014)
+       ru.edu.pr11.BonusCalculatorTest.boundaryAtEightyPercent(BonusCalculatorTest.java:16)
+       java.base/java.lang.reflect.Method.invoke(Method.java:568)
+       java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+       java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+       [...]
+  JUnit Jupiter:BonusCalculatorTest:invalidNumber()
+    MethodSource [className = 'ru.edu.pr11.BonusCalculatorTest', methodName = 'invalidNumber', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+       org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3115)
+       ru.edu.pr11.BonusCalculatorTest.invalidNumber(BonusCalculatorTest.java:34)
+       java.base/java.lang.reflect.Method.invoke(Method.java:568)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+  JUnit Jupiter:BonusCalculatorTest:overLimit()
+    MethodSource [className = 'ru.edu.pr11.BonusCalculatorTest', methodName = 'overLimit', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <35000.0> but was: <40000.0>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:86)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:81)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1014)
+       ru.edu.pr11.BonusCalculatorTest.overLimit(BonusCalculatorTest.java:45)
+       java.base/java.lang.reflect.Method.invoke(Method.java:568)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+  JUnit Jupiter:BonusCalculatorTest:negativeYears()
+    MethodSource [className = 'ru.edu.pr11.BonusCalculatorTest', methodName = 'negativeYears', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+       org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3115)
+       ru.edu.pr11.BonusCalculatorTest.negativeYears(BonusCalculatorTest.java:25)
+       java.base/java.lang.reflect.Method.invoke(Method.java:568)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+  JUnit Jupiter:BonusCalculatorTest:negativeKpi()
+    MethodSource [className = 'ru.edu.pr11.BonusCalculatorTest', methodName = 'negativeKpi', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+       org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3115)
+       ru.edu.pr11.BonusCalculatorTest.negativeKpi(BonusCalculatorTest.java:22)
+       java.base/java.lang.reflect.Method.invoke(Method.java:568)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+  JUnit Jupiter:BonusCalculatorTest:ratingLow()
+    MethodSource [className = 'ru.edu.pr11.BonusCalculatorTest', methodName = 'ratingLow', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+       org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3115)
+       ru.edu.pr11.BonusCalculatorTest.ratingLow(BonusCalculatorTest.java:28)
+       java.base/java.lang.reflect.Method.invoke(Method.java:568)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+  JUnit Jupiter:BonusCalculatorTest:negativeSalaryMustBeRejected()
+    MethodSource [className = 'ru.edu.pr11.BonusCalculatorTest', methodName = 'negativeSalaryMustBeRejected', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+       org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3115)
+       ru.edu.pr11.BonusCalculatorTest.negativeSalaryMustBeRejected(BonusCalculatorTest.java:19)
+       java.base/java.lang.reflect.Method.invoke(Method.java:568)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+  JUnit Jupiter:BonusCalculatorTest:ratingHigh()
+    MethodSource [className = 'ru.edu.pr11.BonusCalculatorTest', methodName = 'ratingHigh', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+       org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+       org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3115)
+       ru.edu.pr11.BonusCalculatorTest.ratingHigh(BonusCalculatorTest.java:31)
+       java.base/java.lang.reflect.Method.invoke(Method.java:568)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+Test run finished after 141 ms
+[         5 containers found      ]
+[         0 containers skipped    ]
+[         5 containers started    ]
+[         0 containers aborted    ]
+[         5 containers successful ]
+[         0 containers failed     ]
+[        17 tests found           ]
+[         0 tests skipped         ]
+[        17 tests started         ]
+[         0 tests aborted         ]
+[         8 tests successful      ]
+[         9 tests failed          ]
+

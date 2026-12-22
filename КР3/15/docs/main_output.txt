@@ -1,0 +1,5 @@
+EMAIL -> NotificationResult[success=true, details=EMAIL]
+SMS -> NotificationResult[success=true, details=SMS]
+INTERNAL -> NotificationResult[success=true, details=INTERNAL]
+PUSH -> NotificationResult[success=true, details=PUSH]
+SMS -> NotificationResult[success=true, details=INTERNAL]
